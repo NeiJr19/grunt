@@ -1,0 +1,94 @@
+// Variables
+@primary-bg: #f5f7fa;
+@card-bg: #ffffff;
+@primary-color: #3498db;
+@primary-color-dark: #2980b9;
+@secondary-color: #27ae60;
+@text-color: #333;
+@border-radius: 8px;
+@border-color: #ccc;
+@shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+// Global styles
+body {
+  font-family: Arial, sans-serif;
+  background-color: @primary-bg;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+// Container for the converter
+.converter-container {
+  background-color: @card-bg;
+  padding: 2rem;
+  border-radius: @border-radius;
+  box-shadow: @shadow;
+  max-width: 400px;
+  width: 100%;
+}
+
+.converter-container h1 {
+  margin-bottom: 1rem;
+  color: @primary-color;
+  font-size: 1.5rem;
+}
+
+// Input group styles
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: @text-color;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid @border-color;
+  border-radius: @border-radius;
+  font-size: 1rem;
+}
+
+// Option radio buttons
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.options label {
+  color: @text-color;
+  font-size: 0.9rem;
+}
+
+// Button styles
+button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: @border-radius;
+  background-color: @primary-color;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: @primary-color-dark;
+}
+
+// Result text
+.result {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: @secondary-color;
+  font-size: 1.1rem;
+}
